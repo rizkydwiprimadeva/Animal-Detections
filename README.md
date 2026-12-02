@@ -17,5 +17,4 @@ YOLO (Ultralytics / Darknet)
 OpenCV
 PyTorch / TensorFlow
 
-📊 Results
-The model achieves high mAP (Mean Average Precision) scores on the test set, with real-time FPS performance on GPU-accelerated hardware.
+📊 Results: The model achieves high mAP (Mean Average Precision) scores on the test set, with real-time FPS performance on GPU-accelerated hardware.
